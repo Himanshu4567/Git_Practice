@@ -1,2 +1,2 @@
-## Git Prcatice
- 
+## Git Prcatice Commands
+
